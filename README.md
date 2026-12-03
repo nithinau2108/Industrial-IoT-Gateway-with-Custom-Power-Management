@@ -59,6 +59,12 @@ At 0.4 A, a linear regulator drops (12 - 5) x 0.4 = 2.8 W as heat. The buck conv
 | USB D+/D- | Differential pair, matched to within 0.2 mm |
 | Antenna | Keep-out on all layers (no tracks, vias or copper) |
 
+### DRC result
+
+0 errors and 0 unconnected items. The 9 warnings are all cosmetic silkscreen items (silkscreen touching the board edge or solder mask on J1/J2, and a few reference labels overlapping on SW1/SW2, U5/FB1 and L1/R4). They do not affect copper or fabrication.
+
+![DRC result](images/drc-result.png)
+
 ![Top copper](images/top-copper.png)
 ![PCB editor](images/pcb-editor.png)
 
@@ -70,7 +76,7 @@ At 0.4 A, a linear regulator drops (12 - 5) x 0.4 = 2.8 W as heat. The buck conv
 ├── Industrial IoT Gateway with Custom Power Management.kicad_sch
 ├── Industrial IoT Gateway with Custom Power Management.kicad_pcb
 ├── gerbers/     Gerber + drill files (exported Dec 2026)
-├── images/      3D view, copper view, system sketch
+├── images/      3D view, copper view, DRC result, system sketch
 └── *.pdf        Datasheets
 ```
 
@@ -81,7 +87,8 @@ At 0.4 A, a linear regulator drops (12 - 5) x 0.4 = 2.8 W as heat. The buck conv
 - [x] Schematic complete
 - [x] PCB placed and routed (0 unrouted)
 - [x] Gerbers and drill files exported
-- [ ] ERC and DRC run clean
+- [x] DRC run: 0 errors, 0 unconnected items, 9 silkscreen-only warnings (see below)
+- [ ] ERC re-run on the final schematic
 - [ ] Layout tuning (shorter buck feedback/compensation routes, input capacitors closer to the buck IC)
 - [ ] BOM with LCSC part numbers
 - [ ] Fabrication, bring-up and firmware (not yet planned)
