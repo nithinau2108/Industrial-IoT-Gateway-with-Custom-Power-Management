@@ -18,6 +18,12 @@ Use cases: factory machine monitoring, agricultural sensor networks, building au
 
 ![System sketch](images/system-sketch.png)
 
+## Schematic
+
+[Full schematic (PDF)](schematic/Industrial-IoT-Gateway-schematic.pdf)
+
+![Schematic](images/schematic.png)
+
 ## Hardware
 
 | Block | Part | Notes |
@@ -75,8 +81,9 @@ At 0.4 A, a linear regulator drops (12 - 5) x 0.4 = 2.8 W as heat. The buck conv
 ├── Industrial IoT Gateway with Custom Power Management.kicad_pro
 ├── Industrial IoT Gateway with Custom Power Management.kicad_sch
 ├── Industrial IoT Gateway with Custom Power Management.kicad_pcb
+├── schematic/   Schematic PDF
 ├── gerbers/     Gerber + drill files (exported Dec 2026)
-├── images/      3D view, copper view, DRC result, system sketch
+├── images/      Schematic, 3D view, copper view, DRC result, system sketch
 └── *.pdf        Datasheets
 ```
 
