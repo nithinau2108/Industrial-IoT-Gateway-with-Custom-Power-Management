@@ -1,0 +1,77 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,7.0.11+dfsg-1build4*%
+%TF.CreationDate,2026-12-02T11:42:13+00:00*%
+%TF.ProjectId,Industrial IoT Gateway with Custom Power Management,496e6475-7374-4726-9961-6c20496f5420,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Soldermask,Bot*%
+%TF.FilePolarity,Negative*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 7.0.11+dfsg-1build4) date 2026-12-02 11:42:13*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+G04 Aperture macros list end*
+%ADD10R,2.000000X2.000000*%
+%ADD11C,2.000000*%
+%ADD12C,0.650000*%
+%ADD13O,2.100000X1.000000*%
+%ADD14O,1.600000X1.000000*%
+%ADD15R,2.600000X2.600000*%
+%ADD16C,2.600000*%
+%ADD17R,3.500000X3.500000*%
+%ADD18RoundRect,0.750000X-0.750000X-1.000000X0.750000X-1.000000X0.750000X1.000000X-0.750000X1.000000X0*%
+%ADD19RoundRect,0.875000X-0.875000X-0.875000X0.875000X-0.875000X0.875000X0.875000X-0.875000X0.875000X0*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,CP1*%
+X122000000Y-126000000D03*
+D11*
+X125500000Y-126000000D03*
+%TD*%
+D12*
+%TO.C,J2*%
+X194200000Y-109890000D03*
+X194200000Y-104110000D03*
+D13*
+X193670000Y-111320000D03*
+D14*
+X197850000Y-111320000D03*
+D13*
+X193670000Y-102680000D03*
+D14*
+X197850000Y-102680000D03*
+%TD*%
+D15*
+%TO.C,J3*%
+X170000000Y-129000000D03*
+D16*
+X175080000Y-129000000D03*
+X180160000Y-129000000D03*
+%TD*%
+D17*
+%TO.C,J1*%
+X113300000Y-108000000D03*
+D18*
+X107300000Y-108000000D03*
+D19*
+X110300000Y-112700000D03*
+%TD*%
+M02*
